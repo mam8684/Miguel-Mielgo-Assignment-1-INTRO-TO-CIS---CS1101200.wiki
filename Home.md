@@ -35,7 +35,7 @@ Basically, a mobile device is somewhat seem to be the same thing as a portable d
 
 So what is it actually the difference between those two? 
 
-According to an article written by Catherine Roseberry, the distinction between those is not focused on its easily maneuver but, it's connectivity. ![](https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcTw5OvOJuc48Vwb8TAAavqoo7B_E8shBKA9gw&usqp=CAU)  ![Wireless Hotspot](https://shop.bt.com/images/product/uni2/DigitalContent/bv/BVFH_C7798142-66D6-48B2-8FC6-519C4D33397D_large.jpg)
+According to an article written by Catherine Roseberry, the distinction is not focused on its easily maneuver but, it's connectivity. ![](https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcTw5OvOJuc48Vwb8TAAavqoo7B_E8shBKA9gw&usqp=CAU)  ![Wireless Hotspot](https://shop.bt.com/images/product/uni2/DigitalContent/bv/BVFH_C7798142-66D6-48B2-8FC6-519C4D33397D_large.jpg)
 
 
 For example, an external hard drive (picture in the left) is considered a portable device while a wireless hotspot (picture in the right) is considered a mobile device. In addition to this, it should be remarked that another great difference between mobile devices and portable devices is that mobile devices are easier to use than portable devices while moving, doing exercise, and walking as mobile devices are usually lighter than portable devices.
