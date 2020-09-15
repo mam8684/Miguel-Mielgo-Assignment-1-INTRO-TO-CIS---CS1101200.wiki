@@ -29,7 +29,7 @@ Now that we have given some examples about portable devices, it might be a good 
 
 3. Methodology
 
-Before getting started with our problem statement, it should clear what we all know about what a mobile device is right? 🤷‍♂️🤷‍♂️
+Before getting started with our problem statement, it should clear what we all know about what a mobile device is right? 🤷‍♂️
 
 Basically, a mobile device is somewhat seem to be the same thing as a portable device; something light and little that can be easily moved around that has been created for a purpose in concrete. 
 
