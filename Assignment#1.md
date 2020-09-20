@@ -38,6 +38,8 @@ According to an article written by Catherine Roseberry, the distinction is not f
 
 
 For example, an external hard drive (picture in the left) is considered a portable device while a wireless hotspot (picture in the right) is considered a mobile device. In addition to this, it should be remarked that another great difference between mobile devices and portable devices is that mobile devices are easier to use than portable devices while moving, doing exercise, and walking as mobile devices are usually lighter than portable devices.
+
+Now that we know the difference, 
 ***
 
 
