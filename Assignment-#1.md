@@ -3,13 +3,13 @@
 ***
 
 
-## 1. Abstract:
+## 1. Abstract
 
 For this project, we are going to state what really is a portable device as well as its characteristics, a couple examples with visual representation and also, we are going to establish a major problem around society which is they do not entirely know the difference between a portable device and a mobile device as well as, state how important are portable devices in our daily lives on contrast with the daily lives before the portable devices.
 ***
 
 
-## 2. Introduction: 
+## 2. Introduction
 
 The first thing to do should be establishing some definitions about the key words of our project. So, What is the meaning of portable? According to the Cambridge English Dictionary, "portable" is something light and little that can be easily moved around. But, what is the actual meaning of device? A "device" it usually is a machine that has been created for a purpose in concrete. Thus, a portable device should be something light and little that can be easily moved around that has been created for a purpose in concrete.   
 
@@ -48,13 +48,13 @@ For example, an external hard drive (picture in the left) is considered a portab
 
 Now that we know the difference, we should all ask ourselves 🤔: Why is it important that we have portable devices nowadays? What these devices added to our lives? 
 
-### Life before portable devices:
+### 3.1 / Life before portable devices:
 
 ![](https://static01.nyt.com/images/2008/05/23/nyregion/23bus1.span.jpg)
 
 Before portable devices where around our daily lives, most of people where living normal lives but in a different way; when people used to travel instead of using a GPS (Global Positioning System) they were using maps so they could not get lost. Also, if people wanted to talk to someone that were not around them, they had to go to a telephone cabin and pay for a call instead of nowadays, having a cellphone and call them for "free". 
 
-### Life after portable devices: 
+### 3.2 / Life after portable devices: 
 
 ![](https://darnell82.files.wordpress.com/2019/05/new-york-state-considers-fining-pedestrians-for-texting-while-crossing-street.jpg)
 
@@ -80,6 +80,13 @@ From now on, what could be the future of portable devices? 🤔🤷‍♂️
 
 A couple ideas that can come to our minds could be that instead of having portable devices, we could investigate on devices that can be installed in our own body that works the same or better than portable devices in a more efficient way. Another idea could be that we still have portable devices but with the-state-of-the-art power, energy and efficiency to the point where non-portable devices are totally replaced by portable devices. 
 
+***
+
+## 7. References 
+
+- Brunton, Kevin. “Small Portable Devices.” BDA Technology, 29 July 2015, https://bdatech.org/what-technology/small-portable-devices/
+
+- Roseberry, Catherine. “What Are Portable Devices?” Lifewire, 10 Dec. 2019, www.lifewire.com/what-are-portable-devices-2377121. 
 
 
 
