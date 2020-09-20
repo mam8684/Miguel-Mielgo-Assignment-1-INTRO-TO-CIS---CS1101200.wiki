@@ -39,7 +39,13 @@ According to an article written by Catherine Roseberry, the distinction is not f
 
 For example, an external hard drive (picture in the left) is considered a portable device while a wireless hotspot (picture in the right) is considered a mobile device. In addition to this, it should be remarked that another great difference between mobile devices and portable devices is that mobile devices are easier to use than portable devices while moving, doing exercise, and walking as mobile devices are usually lighter than portable devices.
 
-Now that we know the difference, 
+Now that we know the difference, we should all ask ourselves 🤔: Why is it important that we have portable devices nowadays? What these devices added to our lives? 
+
+### Life before portable devices: 
+Before portable devices where around our daily lives, most of people where living normal lives but in a different way; when people used to travel instead of using a GPS (Global Positioning System) they were using maps so they could not get lost. Also, if people wanted to talk to someone that were not around them, they had to go to a telephone cabin and pay for a call instead of nowadays, having a cellphone and call them for "free". 
+
+### Life after portable devices: 
+In our current days, we are surrounded by portable devices where people can easily do a lot of things anywhere like for example, working on the street on a project, chatting with people, calculating how much is the change of currency, traveling without getting lost with a GPS, ... And all thanks to these devices. Howbeit, despite there are a lot of positive things about it, there are also negative effects on portable devices where 
 ***
 
 
