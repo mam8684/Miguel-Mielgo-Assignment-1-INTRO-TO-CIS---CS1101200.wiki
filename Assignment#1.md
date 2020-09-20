@@ -1,14 +1,14 @@
-THE GREAT PORTABLE DEVICES !! 
+# THE GREAT PORTABLE DEVICES !! 
 
 ***
 
-1. Abstract:
+## 1. Abstract:
 
 For this project, we are going to state what really is a portable device as well as its characteristics, a couple examples with visual representation and also, we are going to establish a major problem around society which is they do not entirely know the difference between a portable device and a mobile device. 
 
 ***
 
-2. Introduction: 
+## 2. Introduction: 
 
 The first thing to do should be establishing some definitions about the key words of our project. So, What is the meaning of portable? According to the Cambridge English Dictionary, "portable" is something light and little that can be easily moved around. But, what is the actual meaning of device? A "device" it usually is a machine that has been created for a purpose in concrete. Thus, a portable device should be something light and little that can be easily moved around that has been created for a purpose in concrete.   
 
@@ -25,7 +25,7 @@ Now that we have given some examples about portable devices, it might be a good 
 ***
 
 
-3. Methodology
+## 3. Methodology
 
 Before getting started with our problem statement, it should clear what we all know about what a mobile device is right? 🤷‍♂️
 
@@ -40,14 +40,14 @@ For example, an external hard drive (picture in the left) is considered a portab
 
 ***
 
-4. Results 
+## 4. Results 
 
 After reaching to this point, now we should know what a portable device really is (something light and little that can be easily moved around that has been created for a purpose in concrete) that can be easily misunderstood by a mobile device as they share a lot of characteristics but which differences are its connectivity and that mobile devices are usually lighter than portable devices as well as more handy than portable devices while moving, doing exercise, or walking.
 
 
 ***
 
-5. Conclusion
+## 5. Conclusion
 
 
  
