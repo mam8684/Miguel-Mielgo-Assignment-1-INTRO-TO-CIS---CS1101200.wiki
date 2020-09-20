@@ -88,6 +88,10 @@ A couple ideas that can come to our minds could be that instead of having portab
 
 - Roseberry, Catherine. “What Are Portable Devices?” Lifewire, 10 Dec. 2019, www.lifewire.com/what-are-portable-devices-2377121. 
 
+- https://github.com/mam8684/Miguel-Mielgo-Assignment-1-INTRO-TO-CIS---CS1101200/tree/master/Documentation
+
+- 
+
 
 
 
