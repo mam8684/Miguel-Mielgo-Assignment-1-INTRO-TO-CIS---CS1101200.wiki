@@ -2,11 +2,12 @@
 
 ***
 
+
 ## 1. Abstract:
 
-For this project, we are going to state what really is a portable device as well as its characteristics, a couple examples with visual representation and also, we are going to establish a major problem around society which is they do not entirely know the difference between a portable device and a mobile device. 
-
+For this project, we are going to state what really is a portable device as well as its characteristics, a couple examples with visual representation and also, we are going to establish a major problem around society which is they do not entirely know the difference between a portable device and a mobile device as well as, state how important are portable devices in our daily lives on contrast with the daily lives before the portable devices.
 ***
+
 
 ## 2. Introduction: 
 
@@ -21,8 +22,8 @@ Another gaming portable device this one created by Sony.
 A portable device that works like a desktop and a computer that let you work anywhere online and offline. 
 
 Now that we have given some examples about portable devices, it might be a good idea that we state a worldwide problem or concussion with portable devices. The problem is the following one: what is it actually the difference between a portable device and a mobile device?
-
 ***
+
 
 
 ## 3. Methodology
@@ -37,15 +38,15 @@ According to an article written by Catherine Roseberry, the distinction is not f
 
 
 For example, an external hard drive (picture in the left) is considered a portable device while a wireless hotspot (picture in the right) is considered a mobile device. In addition to this, it should be remarked that another great difference between mobile devices and portable devices is that mobile devices are easier to use than portable devices while moving, doing exercise, and walking as mobile devices are usually lighter than portable devices.
-
 ***
+
 
 ## 4. Results 
 
 After reaching to this point, now we should know what a portable device really is (something light and little that can be easily moved around that has been created for a purpose in concrete) that can be easily misunderstood by a mobile device as they share a lot of characteristics but which differences are its connectivity and that mobile devices are usually lighter than portable devices as well as more handy than portable devices while moving, doing exercise, or walking.
-
-
 ***
+
+
 
 ## 5. Conclusion
 
