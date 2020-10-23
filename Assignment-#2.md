@@ -12,7 +12,7 @@ For the realization of this assignment, the matter to discuss is multi-threading
 
 Since ancient times, one of the most nurture things about human-beings has always been the ability to perform more than one task at the same time. However, one of the most common mistakes people do is saying that multi-threading is more or less, the same thing as multi-tasking. 
 According to the Oxford Dictionary (1), multi-threading is a technique by which a single set of code can be used by several processors at different stages of execution. In other words, multi-threading is a process that our computer processors do where, by just using a single set of code, these processors will work according to that code to accomplish different stages of execution. In addition to this, it should be highlighted that threading itself is not related to it. Therefore, in order to have the proper knowledge about all the technicalities, according to the Oxford Dictionary (2), threading is a facility for organizing a series of posts relating to the same subject as a linked sequence on an online forum. 
-However, What is actually multi-threading? What does this process actually consist of and what are its steps? How life was before and after multi-threading?
+However, What is actually multi-threading? What does this process actually consist of and what are its steps? What are its advantages and disadvantages?
 
 ***
   
