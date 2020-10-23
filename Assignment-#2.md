@@ -46,5 +46,30 @@ Now that we know what actually is multi-threading and its steps, we should progr
 
 3. There is a lack of coordination between threads and operating system kernel. 
 
+***
+
+## 3 . Results
+
+Overall, after all this explanation now we can say what multi-threading and threading by itself is, the different types of multi-threading that exists, and the advantages and disadvantages of this process. After all, it should be clarified that multi-threading is really a useful tool nowadays four our daily lives as a lot of stuff that we do from our electronic device that we want them to be done at the same moment as others can work thanks to this. 
+
+***
+
+## 4. Conclusions
+
+To sum up with, multi-threading is useful as it lets systems execute multiple tasks at once and thus, things for human-beings will be less time-consuming and without taking apart the fact that it has a brilliant future above due to the fact that, multi-threading could be considered as a lately technological breakthrough in the computing world.
+
+***
+
+## 5. References
+
+(1): Oxford . “Multithreading: Definition of Multithreading by Oxford Dictionary on Lexico.com Also Meaning of Multithreading.” Lexico Dictionaries | English, Lexico Dictionaries, www.lexico.com/en/definition/multithreading. 
+
+(2): Oxford. “Threading: Definition of Threading by Oxford Dictionary on Lexico.com Also Meaning of Threading.” Lexico Dictionaries | English, Lexico Dictionaries, www.lexico.com/en/definition/threading. 
+
+(3): Triangles. “A Gentle Introduction to Multithreading.” Internal Pointers, 6 Mar. 2019, www.internalpointers.com/post/gentle-introduction-multithreading. 
+  
+
+
+
 
 
